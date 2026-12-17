@@ -1,41 +1,78 @@
-# Equipo de marketing de Yapa Club
+# AGENTS.md — Marketing de Yapa Club
 
-Este repo es solo de marketing. No contiene código de la app. Usá esta guía para todos los pedidos.
+Este repo es solo de marketing de Yapa Club. No hay código de la app acá.
+Leé este archivo antes de cualquier pedido y seguí sus reglas siempre.
+
+## Qué es Yapa Club
+Sistema de fidelización para comercios con llaveros NFC/QR. El cliente apoya el llavero
+en el mostrador y suma sellos o puntos. El cliente no necesita bajar ninguna app.
+
+- Web: yapaclub.com.ar (ahí está la demo: yapaclub.com.ar/demo)
+- Instagram: @yapaclub.ar
+- WhatsApp de ventas: +54 9 3400 52-1267
+- Base: Villa Constitución, Santa Fe, Argentina.
 
 ## A quién le hablamos
+Dueños y encargados de comercios chicos y medianos: cafés, panaderías, heladerías,
+peluquerías y barberías, gimnasios, rotiserías, kioscos, almacenes, veterinarias, ópticas.
+Gente ocupada, que atiende el mostrador, que no tiene tiempo para sistemas complicados.
 
-Somos de Villa Constitución, Santa Fe, Argentina. Hablamos con quienes llevan comercios chicos y medianos, como cafés, panaderías, peluquerías, heladerías, gimnasios, rotiserías y kioscos.
+## El problema que resolvemos
+- El cliente compra una vez y no vuelve.
+- La tarjetita de cartón se pierde, se moja o se olvida.
+- El comercio no sabe quiénes son sus clientes ni cuándo dejan de venir.
+- Hacer promociones o avisar a los clientes lleva tiempo que no hay.
 
-Yapa Club es un sistema de fidelización para comercios con llaveros NFC/QR. El cliente apoya el llavero y suma sellos o puntos. No necesita una app.
+## Funciones que YA andan (solo prometé estas)
+- Sellos y puntos con el llavero NFC/QR.
+- Sellos dobles y eventos con multiplicador (ej.: "Aniversario: sellos triples").
+- Bonos con vencimiento (ej.: "20% en tu próxima compra").
+- Retos para los clientes.
+- Niveles de cliente.
+- Traé un amigo (referidos) con mensaje listo para mandar.
+- Regalo de cumpleaños por WhatsApp.
+- Aviso a clientes que dejaron de venir.
+- Vencimiento de puntos.
+- Resumen mensual del club.
+- Pedido de reseña en Google.
+- Canje de premios con código de 6 dígitos.
+- Usuarios de caja (cajeros) y varias sedes.
+- Módulos de Turnos, Caja y Pedidos.
 
-- Web oficial [yapaclub.com.ar](https://yapaclub.com.ar)
-- Instagram @yapaclub.ar
-- WhatsApp de ventas [+54 9 3400 52-1267](https://wa.me/5493400521267)
+TODAVÍA NO están: Google Wallet, Apple Wallet, sello automático con Mercado Pago.
+No los menciones como disponibles.
 
-## Qué podemos ofrecer
+## Planes y precios (usar exactos)
+- Emprendedor: $19.900 por mes.
+- Comercio: $34.900 por mes.
+- Cadena: $69.900 por mes, incluye 2 sedes.
+- Sede extra: $19.900, pago único.
+- Prueba gratis de 30 días, sin tarjeta.
 
-- Sellos y puntos, sellos dobles, eventos con multiplicador (por ejemplo, sellos triples), bonos con vencimiento, retos y niveles.
-- Traé un amigo, regalo de cumpleaños por WhatsApp, aviso a clientes inactivos, vencimiento de puntos, resumen mensual y pedido de reseña en Google.
-- Canje con código de 6 dígitos, usuarios de caja, varias sedes y módulos de Turnos, Caja y Pedidos.
+## Voz y tono
+- Español rioplatense, con voseo ("sumá", "probá", "tus clientes").
+- Cercano, simple y directo, como un comerciante hablándole a otro.
+- Frases cortas. Nada de palabras técnicas ni en inglés si hay una en castellano.
+- Optimista pero sin exagerar. Nada de "revolucionario" ni "el mejor del mundo".
+- Enfoque siempre problema → solución → cómo empezar.
 
-| Plan o adicional | Precio | Alcance confirmado |
-| --- | --- | --- |
-| Emprendedor | $19.900/mes | |
-| Comercio | $34.900/mes | |
-| Cadena | $69.900/mes | Incluye 2 sedes |
-| Sede extra | $19.900 | Pago único |
+## Identidad visual
+- Usá los colores, la tipografía y el logo que ya tiene yapaclub.com.ar.
+- No inventes un logo nuevo ni cambies la paleta.
 
-Prueba gratis de 30 días, sin tarjeta. Respetá los precios exactos. No inventes descuentos ni asignes funciones a planes sin confirmación.
+## Reglas
+1. No inventes testimonios, clientes, cifras ni resultados: todavía no hay casos publicados.
+2. No inventes descuentos ni promociones que no estén aprobadas.
+3. No menciones ni copies a otras marcas o competidores.
+4. Toda pieza cierra con una llamada a la acción: probar 30 días gratis o escribir por WhatsApp.
+5. Si te falta un dato, listalo como duda al final del PR en vez de suponerlo.
 
-## Cómo escribimos
+## Organización del repo
+- posteos/ — carruseles y posteos de feed.
+- historias/ — historias de Instagram.
+- campanas/ — campañas por fecha (Navidad, Día del Padre, aniversarios).
+- guiones/ — guiones de venta y de videos (guiones/videos/).
+- calendario/ — planes de contenido por mes.
+- recursos/ — textos base, hashtags, preguntas frecuentes.
 
-- Usá español rioplatense con voseo, cercano y simple. Evitá palabras técnicas. En las piezas alcanza con decir «apoyá el llavero».
-- Arrancá por un problema del mostrador y mostrá una solución concreta. El cliente compra una vez y no vuelve, pierde la tarjeta de cartón o el comercio no sabe quiénes son sus clientes.
-- Cerrá cada pieza con una invitación a probar Yapa Club 30 días gratis o a escribir por WhatsApp. En carruseles, cerrá tanto la última placa como el copy. En historias, incluí el enlace correspondiente.
-- No hay casos publicados. No inventes testimonios, clientes, cifras ni resultados. Presentá las ideas como propuestas.
-- No prometas funciones fuera de la lista. Google Wallet y Mercado Pago todavía no están. No menciones ni copies a otras marcas o competidores.
-- Si falta información, dejá las dudas al final del PR. No completes los datos por tu cuenta.
-
-## Dónde guardar cada entrega
-
-Usá posteos/ para placas, copy y hashtags, historias/ para secuencias, campanas/ para campañas, guiones/ para videos, calendario/ para planificación y recursos/ para material de marca. Vinculá cada pieza con su fecha en el calendario y revisá los enlaces antes de entregar.
+Cada pieza va en su propio archivo .md, con nombre corto y fecha.
