@@ -60,6 +60,6 @@ En P01 a P10 figura un texto breve para el calendario. Para publicar usá las pl
 
 | Fecha | Objetivo | Formato | Texto |
 | --- | --- | --- | --- |
-| 08/01 | Invitar a empezar | [Reel P13](../guiones/videos/08-01-llavero.md) | ¿Otra vez se olvidaron la tarjeta de sellos? Con Yapa Club, alcanza con el llavero. Tu cliente lo apoya en caja y suma un sello con su compra. Sin bajar ninguna app. Probá Yapa Club 30 días gratis, sin tarjeta. |
+| 08/01 | Invitar a empezar | [Reel P13](../guiones/videos/08-01-llavero.md) | ¿Otra vez sin la tarjetita? Tu cliente apoya el llavero en caja. Primera compra, primer sello. Vuelve, lo apoya y suma otro sello. Cada sello lo acerca a su premio. Probá Yapa Club 30 días gratis, sin tarjeta. |
 | 08/01 | Mostrar una situación de venta | Historia H21 · Video | ¿Primera compra del año en tu kiosco? Antes de dar el vuelto, ofrecé sumar puntos con el llavero. Escribinos por WhatsApp. |
 | 09/01 | Cerrar la campaña | Historia H22 · Encuesta | ¿Qué querés dejar atrás este enero? [Tarjetas perdidas / Visitas sin vuelta] Empezá con el llavero de Yapa Club. Probá Yapa Club 30 días gratis. |

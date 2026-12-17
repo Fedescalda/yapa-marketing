@@ -1,26 +1,29 @@
 1
 00:00:00,000 --> 00:00:03,000
-¿Otra vez se olvidaron
-la tarjeta de sellos?
+¿Otra vez sin la tarjetita?
+¿Cómo suman sellos tus clientes?
 
 2
 00:00:03,000 --> 00:00:06,000
-Con Yapa Club, alcanza
-con el llavero.
+Tu cliente apoya el llavero en caja.
+Sin bajar ninguna app.
 
 3
 00:00:06,000 --> 00:00:09,000
-Tu cliente lo apoya en caja…
+Primera compra, primer sello.
+Demo de cafetería
 
 4
 00:00:09,000 --> 00:00:12,000
-…y suma un sello con su compra.
+Vuelve, lo apoya y suma otro sello.
+Demo de cafetería
 
 5
-00:00:12,000 --> 00:00:14,000
-Sin bajar ninguna app.
+00:00:12,000 --> 00:00:14,500
+Cada sello lo acerca a su premio.
+¡Sumaste un sello! Sin tarjeta de cartón.
 
 6
-00:00:14,000 --> 00:00:18,000
-Probá Yapa Club 30 días
-gratis, sin tarjeta.
+00:00:14,500 --> 00:00:18,000
+Probá Yapa Club 30 días gratis.
+Sin tarjeta. yapaclub.com.ar
